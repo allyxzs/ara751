@@ -1,0 +1,18 @@
+[package]
+name = "ara751"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 751 Qualidade de Testes — testes fracos, lentos e redundantes expostos no boletim, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara751"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara751"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
