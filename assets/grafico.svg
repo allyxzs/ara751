@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#8a6b4a"/>
+<line x1="0" y1="40" x2="820" y2="40" stroke="#7a5d3f" stroke-width="3"/>
+<line x1="0" y1="116" x2="820" y2="116" stroke="#7a5d3f" stroke-width="3"/>
+<line x1="0" y1="192" x2="820" y2="192" stroke="#7a5d3f" stroke-width="3"/>
+<line x1="0" y1="268" x2="820" y2="268" stroke="#7a5d3f" stroke-width="3"/>
+<line x1="0" y1="344" x2="820" y2="344" stroke="#7a5d3f" stroke-width="3"/>
+<line x1="0" y1="420" x2="820" y2="420" stroke="#7a5d3f" stroke-width="3"/>
+<g transform="rotate(-1.2 410 230)">
+<rect x="90" y="26" width="640" height="408" fill="#fdfaf0" stroke="#c9bfa5" stroke-width="2"/>
+<line x1="140" y1="26" x2="140" y2="434" stroke="#e5a3a3" stroke-width="2"/>
+<line x1="90" y1="120" x2="730" y2="120" stroke="#b9cfe3" stroke-width="1.5"/>
+<line x1="90" y1="150" x2="730" y2="150" stroke="#b9cfe3" stroke-width="1.5"/>
+<line x1="90" y1="180" x2="730" y2="180" stroke="#b9cfe3" stroke-width="1.5"/>
+<line x1="90" y1="210" x2="730" y2="210" stroke="#b9cfe3" stroke-width="1.5"/>
+<line x1="90" y1="240" x2="730" y2="240" stroke="#b9cfe3" stroke-width="1.5"/>
+<line x1="90" y1="270" x2="730" y2="270" stroke="#b9cfe3" stroke-width="1.5"/>
+<line x1="90" y1="300" x2="730" y2="300" stroke="#b9cfe3" stroke-width="1.5"/>
+<line x1="90" y1="330" x2="730" y2="330" stroke="#b9cfe3" stroke-width="1.5"/>
+<line x1="90" y1="360" x2="730" y2="360" stroke="#b9cfe3" stroke-width="1.5"/>
+<line x1="90" y1="390" x2="730" y2="390" stroke="#b9cfe3" stroke-width="1.5"/>
+<line x1="90" y1="420" x2="730" y2="420" stroke="#b9cfe3" stroke-width="1.5"/>
+<circle cx="115" cy="80" r="9" fill="#8a6b4a" stroke="#c9bfa5" stroke-width="2"/>
+<circle cx="115" cy="230" r="9" fill="#8a6b4a" stroke="#c9bfa5" stroke-width="2"/>
+<circle cx="115" cy="380" r="9" fill="#8a6b4a" stroke="#c9bfa5" stroke-width="2"/>
+<text x="410" y="62" text-anchor="middle" font-family="Georgia, serif" font-size="15" letter-spacing="3" fill="#5b4a33">ESCOLA DE ENGENHARIA DE SOFTWARE</text>
+<text x="410" y="92" text-anchor="middle" font-family="Georgia, serif" font-size="27" fill="#2e2a24">Boletim da suíte — ARA 751</text>
+<text x="160" y="114" font-family="Georgia, serif" font-size="15" fill="#5b4a33">aluna: suíte "loja-virtual" · 16 testes · referência 2026-12-16</text>
+<text x="160" y="156" font-family="Georgia, serif" font-size="19" fill="#2e2a24">Assertividade</text>
+<rect x="330" y="142" width="250" height="16" fill="#efe8d5" stroke="#c9bfa5"/>
+<rect x="330" y="142" width="165.3" height="16" fill="#b06a00"/>
+<line x1="505" y1="138" x2="505" y2="162" stroke="#2e2a24" stroke-width="2"/>
+<text x="600" y="157" font-family="Georgia, serif" font-size="24" fill="#b06a00">6,6 (C)</text>
+<text x="160" y="198" font-family="Georgia, serif" font-size="19" fill="#2e2a24">Velocidade</text>
+<rect x="330" y="184" width="250" height="16" fill="#efe8d5" stroke="#c9bfa5"/>
+<rect x="330" y="184" width="141.7" height="16" fill="#b06a00"/>
+<line x1="505" y1="180" x2="505" y2="204" stroke="#2e2a24" stroke-width="2"/>
+<text x="600" y="199" font-family="Georgia, serif" font-size="24" fill="#b06a00">5,7 (C)</text>
+<text x="160" y="240" font-family="Georgia, serif" font-size="19" fill="#2e2a24">Unicidade</text>
+<rect x="330" y="226" width="250" height="16" fill="#efe8d5" stroke="#c9bfa5"/>
+<rect x="330" y="226" width="218.8" height="16" fill="#1d4e9e"/>
+<line x1="505" y1="222" x2="505" y2="246" stroke="#2e2a24" stroke-width="2"/>
+<text x="600" y="241" font-family="Georgia, serif" font-size="24" fill="#1d4e9e">8,8 (B)</text>
+<text x="160" y="282" font-family="Georgia, serif" font-size="19" fill="#2e2a24">Cobertura</text>
+<rect x="330" y="268" width="250" height="16" fill="#efe8d5" stroke="#c9bfa5"/>
+<rect x="330" y="268" width="155.3" height="16" fill="#b06a00"/>
+<line x1="505" y1="264" x2="505" y2="288" stroke="#2e2a24" stroke-width="2"/>
+<text x="600" y="283" font-family="Georgia, serif" font-size="24" fill="#b06a00">6,2 (C)</text>
+<text x="160" y="324" font-family="Georgia, serif" font-size="19" fill="#2e2a24">Estabilidade</text>
+<rect x="330" y="310" width="250" height="16" fill="#efe8d5" stroke="#c9bfa5"/>
+<rect x="330" y="310" width="187.5" height="16" fill="#1d4e9e"/>
+<line x1="505" y1="306" x2="505" y2="330" stroke="#2e2a24" stroke-width="2"/>
+<text x="600" y="325" font-family="Georgia, serif" font-size="24" fill="#1d4e9e">7,5 (B)</text>
+<text x="505" y="140" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#5b4a33">média 7</text>
+<text x="160" y="392" font-family="Georgia, serif" font-size="20" fill="#2e2a24">Média final: <tspan fill="#b06a00" font-size="26">6,9</tspan> (conceito C)</text>
+<path d="M470 400 q18 -22 30 -4 q10 15 26 -6 q14 -18 30 -2" fill="none" stroke="#1d4e9e" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="460" y1="408" x2="600" y2="408" stroke="#5b4a33" stroke-width="1.5"/>
+<text x="530" y="424" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#5b4a33">assinatura da professora</text>
+<g transform="rotate(-11 620 330)" opacity="0.88">
+<rect x="512" y="302" width="216" height="56" rx="8" fill="none" stroke="#b06a00" stroke-width="5"/>
+<text x="620" y="340" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="27" letter-spacing="2" fill="#b06a00">RECUPERAÇÃO</text>
+</g>
+</g>
+</svg>
